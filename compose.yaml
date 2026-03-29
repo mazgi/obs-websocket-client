@@ -113,7 +113,7 @@ services:
       context: ./Dockerfiles.d/obs-mock
     environment:
       OBS_MOCK_PORT: "4455"
-      OBS_MOCK_PASSWORD: "${OBS_MOCK_PASSWORD:-}"
+      OBS_MOCK_PASSWORD: "${OBS_MOCK_PASSWORD:-pass}"
     ports:
       - "14455:4455"
 
