@@ -6,6 +6,7 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { AuthModule } from './auth/auth.module';
 import { ItemsModule } from './items/items.module';
+import { ObsInstancesModule } from './obs-instances/obs-instances.module';
 import { PrismaModule } from './prisma/prisma.module';
 import { UsersModule } from './users/users.module';
 
@@ -32,6 +33,7 @@ const i18nPath = existsSync(path.join(__dirname, '..', 'i18n'))
     UsersModule,
     AuthModule,
     ItemsModule,
+    ObsInstancesModule,
   ],
   controllers: [AppController],
   providers: [AppService],

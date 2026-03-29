@@ -17,8 +17,7 @@ module.exports = {
   // Allow the Playwright container (web-e2e-tests) to reach the dev server
   // via the Docker service name "web".
   allowedDevOrigins: ['web'],
-  // Static export-friendly; suitable for SPA static hosting
-  output: 'export',
+  output: 'standalone',
   // Proxy API requests through the dev server so both browsers (host) and
   // Playwright containers (Docker internal network) can reach the backend.
   // BACKEND_URL is a server-side env var set in compose.yaml; it never

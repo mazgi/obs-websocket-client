@@ -20,6 +20,10 @@ export class PrismaService implements OnModuleInit, OnModuleDestroy {
     return this.client.socialAccount;
   }
 
+  get obsInstance() {
+    return this.client.obsInstance;
+  }
+
   constructor() {
     this.pool = new Pool({ connectionString: process.env.DATABASE_URL });
     this.client = new PrismaClient({

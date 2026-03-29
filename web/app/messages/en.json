@@ -59,6 +59,7 @@
   },
   "Nav": {
     "dashboard": "Dashboard",
+    "obsInstances": "OBS Instances",
     "items": "Items",
     "settings": "Settings",
     "signOut": "Sign out"
@@ -130,6 +131,45 @@
     "signInLink": "Sign in",
     "showPassword": "Show password",
     "hidePassword": "Hide password"
+  },
+  "ObsInstances": {
+    "title": "OBS Instances",
+    "displayName": "Display name",
+    "displayNamePlaceholder": "e.g. My OBS",
+    "host": "Host",
+    "hostPlaceholder": "e.g. localhost",
+    "port": "Port",
+    "portCustom": "Custom…",
+    "password": "Password",
+    "passwordPlaceholder": "Optional",
+    "add": "Add",
+    "adding": "Adding…",
+    "delete": "Delete",
+    "empty": "No OBS instances yet.",
+    "errorFallback": "Something went wrong"
+  },
+  "ObsInstanceDetail": {
+    "backToList": "Back to list",
+    "connect": "Connect",
+    "connecting": "Connecting…",
+    "disconnect": "Disconnect",
+    "statusConnected": "Connected",
+    "statusDisconnected": "Disconnected",
+    "connectionFailed": "Connection failed",
+    "instanceNotFound": "Instance not found",
+    "output": "Output",
+    "startStream": "Start Stream",
+    "stopStream": "Stop Stream",
+    "startRecord": "Start Record",
+    "stopRecord": "Stop Record",
+    "scenes": "Scenes",
+    "sources": "Sources",
+    "visible": "Visible",
+    "hidden": "Hidden",
+    "audioMixer": "Audio Mixer",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "errorFallback": "Something went wrong"
   },
   "Items": {
     "title": "Items",

@@ -443,6 +443,276 @@ button {
   background: var(--color-danger-bg);
 }
 
+/* OBS instances */
+
+.obs-form {
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.obs-form-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.obs-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.obs-form-field-grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.obs-form-field label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.obs-form-field input,
+.obs-form-field select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-size: 0.9375rem;
+  outline: none;
+  transition: border-color 0.15s;
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.obs-form-field input:focus,
+.obs-form-field select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-focus-ring);
+}
+
+.obs-form-field input[type='number'] {
+  width: 6rem;
+}
+
+.obs-form-field select {
+  width: 6rem;
+}
+
+.obs-form-submit {
+  width: auto;
+  align-self: flex-end;
+}
+
+.obs-instance-host {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.obs-instance-link {
+  text-decoration: none;
+  color: inherit;
+  flex: 1;
+  min-width: 0;
+}
+
+.obs-instance-link:hover .item-name {
+  color: var(--color-primary);
+}
+
+/* OBS instance detail page */
+
+.obs-detail-header {
+  margin-bottom: 1.5rem;
+}
+
+.obs-back-link {
+  font-size: 0.8125rem;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.obs-back-link:hover {
+  text-decoration: underline;
+}
+
+.obs-connection-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.obs-connect-btn {
+  width: auto;
+}
+
+.obs-status {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.obs-status-connected {
+  color: #16a34a;
+}
+
+.obs-status-disconnected {
+  color: var(--color-text-muted);
+}
+
+.obs-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.obs-section {
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+}
+
+.obs-section-title {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.obs-output-buttons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.obs-output-btn {
+  padding: 0.5rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background: transparent;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.obs-output-btn:hover {
+  border-color: var(--color-text-muted);
+}
+
+.obs-output-active {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+  border-color: var(--color-danger);
+}
+
+.obs-output-active:hover {
+  background: var(--color-danger);
+  color: #fff;
+  border-color: var(--color-danger);
+}
+
+.obs-scene-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.obs-scene-btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background: transparent;
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.obs-scene-btn:hover {
+  color: var(--color-text);
+  border-color: var(--color-text-muted);
+}
+
+.obs-scene-btn-active {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+  background: var(--color-focus-ring);
+}
+
+.obs-toggle-btn {
+  padding: 0.25rem 0.625rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.obs-toggle-on {
+  background: rgba(34, 197, 94, 0.1);
+  color: #16a34a;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.obs-toggle-on:hover {
+  background: rgba(34, 197, 94, 0.2);
+}
+
+.obs-toggle-off {
+  background: transparent;
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+}
+
+.obs-toggle-off:hover {
+  background: var(--color-bg);
+}
+
+.obs-audio-row {
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.obs-audio-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.obs-volume-slider {
+  width: 120px;
+  cursor: pointer;
+}
+
+.obs-mute-btn {
+  padding: 0.25rem 0.625rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  background: transparent;
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.obs-mute-btn:hover {
+  background: var(--color-bg);
+}
+
+.obs-muted {
+  color: var(--color-danger);
+  border-color: var(--color-danger);
+  background: var(--color-danger-bg);
+}
+
 /* Auth divider (between password form and OAuth buttons) */
 
 .auth-divider {
