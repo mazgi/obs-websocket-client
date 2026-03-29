@@ -5,6 +5,7 @@ import { LanguageSwitcher } from './LanguageSwitcher'
 
 const NAV_LINKS = [
   { href: '/dashboard', labelKey: 'dashboard' },
+  { href: '/obs-instances', labelKey: 'obsInstances' },
   { href: '/items', labelKey: 'items' },
   { href: '/settings', labelKey: 'settings' },
 ] as const

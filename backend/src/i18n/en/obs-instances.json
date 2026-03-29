@@ -1,0 +1,4 @@
+{
+  "NOT_FOUND": "OBS instance #{id} not found",
+  "NOT_OWNER": "You do not own this OBS instance"
+}

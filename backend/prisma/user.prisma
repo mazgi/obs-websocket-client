@@ -16,4 +16,5 @@ model User {
   updatedAt                  DateTime              @updatedAt
   items                      Item[]
   socialAccounts             SocialAccount[]
+  obsInstances               ObsInstance[]
 }

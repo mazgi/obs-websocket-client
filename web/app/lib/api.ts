@@ -49,6 +49,17 @@ export interface Item {
   updatedAt: string
 }
 
+export interface ObsInstance {
+  id: string
+  displayName: string
+  host: string
+  port: number
+  password?: string | null
+  userId: string
+  createdAt: string
+  updatedAt: string
+}
+
 async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
   const res = await fetch(`${API_BASE}${path}`, {
     ...options,
@@ -169,6 +180,45 @@ export function createItem(accessToken: string, name: string): Promise<Item> {
 
 export async function deleteItem(accessToken: string, id: string): Promise<void> {
   const res = await fetch(`${API_BASE}/items/${id}`, {
+    method: 'DELETE',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${accessToken}`,
+    },
+  })
+  if (!res.ok) {
+    const body = await res.json().catch(() => ({}))
+    throw new Error((body as { message?: string }).message ?? res.statusText)
+  }
+}
+
+// --- OBS Instances ---
+
+export function getObsInstances(accessToken: string): Promise<ObsInstance[]> {
+  return request('/obs-instances', {
+    headers: { Authorization: `Bearer ${accessToken}` },
+  })
+}
+
+export function getObsInstance(accessToken: string, id: string): Promise<ObsInstance> {
+  return request(`/obs-instances/${id}`, {
+    headers: { Authorization: `Bearer ${accessToken}` },
+  })
+}
+
+export function createObsInstance(
+  accessToken: string,
+  data: { displayName: string; host: string; port: number; password?: string },
+): Promise<ObsInstance> {
+  return request('/obs-instances', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${accessToken}` },
+    body: JSON.stringify(data),
+  })
+}
+
+export async function deleteObsInstance(accessToken: string, id: string): Promise<void> {
+  const res = await fetch(`${API_BASE}/obs-instances/${id}`, {
     method: 'DELETE',
     headers: {
       'Content-Type': 'application/json',

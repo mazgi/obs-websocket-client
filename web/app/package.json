@@ -10,6 +10,7 @@
   "dependencies": {
     "next": "16.x",
     "next-intl": "^4",
+    "obs-websocket-js": "^5.0.8",
     "react": "19.x",
     "react-dom": "19.x"
   },

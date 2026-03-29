@@ -24,6 +24,8 @@ services:
         condition: service_healthy
       mailpit:
         condition: service_started
+      obs-mock:
+        condition: service_started
     env_file:
       - .secrets.env
       - .env
@@ -105,6 +107,15 @@ services:
       - ~/.azure:/mnt/.azure:ro
       - ~/.config/gcloud:/mnt/.config/gcloud:ro
     working_dir: /work/iac
+
+  obs-mock:
+    build:
+      context: ./Dockerfiles.d/obs-mock
+    environment:
+      OBS_MOCK_PORT: "4455"
+      OBS_MOCK_PASSWORD: "${OBS_MOCK_PASSWORD:-}"
+    ports:
+      - "14455:4455"
 
   mailpit:
     image: axllent/mailpit:latest

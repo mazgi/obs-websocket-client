@@ -59,6 +59,7 @@
   },
   "Nav": {
     "dashboard": "ダッシュボード",
+    "obsInstances": "OBSインスタンス",
     "items": "アイテム",
     "settings": "設定",
     "signOut": "サインアウト"
@@ -130,6 +131,45 @@
     "signInLink": "サインイン",
     "showPassword": "パスワードを表示",
     "hidePassword": "パスワードを非表示"
+  },
+  "ObsInstances": {
+    "title": "OBSインスタンス",
+    "displayName": "表示名",
+    "displayNamePlaceholder": "例: マイOBS",
+    "host": "ホスト",
+    "hostPlaceholder": "例: localhost",
+    "port": "ポート",
+    "portCustom": "カスタム…",
+    "password": "パスワード",
+    "passwordPlaceholder": "任意",
+    "add": "追加",
+    "adding": "追加中…",
+    "delete": "削除",
+    "empty": "OBSインスタンスがありません。",
+    "errorFallback": "エラーが発生しました"
+  },
+  "ObsInstanceDetail": {
+    "backToList": "一覧に戻る",
+    "connect": "接続",
+    "connecting": "接続中…",
+    "disconnect": "切断",
+    "statusConnected": "接続済み",
+    "statusDisconnected": "未接続",
+    "connectionFailed": "接続に失敗しました",
+    "instanceNotFound": "インスタンスが見つかりません",
+    "output": "出力",
+    "startStream": "配信開始",
+    "stopStream": "配信停止",
+    "startRecord": "録画開始",
+    "stopRecord": "録画停止",
+    "scenes": "シーン",
+    "sources": "ソース",
+    "visible": "表示",
+    "hidden": "非表示",
+    "audioMixer": "音声ミキサー",
+    "mute": "ミュート",
+    "unmute": "ミュート解除",
+    "errorFallback": "エラーが発生しました"
   },
   "Items": {
     "title": "アイテム",

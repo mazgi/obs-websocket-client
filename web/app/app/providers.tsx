@@ -51,7 +51,7 @@ export function Providers({ children }: { children: ReactNode }) {
   }
 
   return (
-    <NextIntlClientProvider locale={locale} messages={messages[locale]}>
+    <NextIntlClientProvider locale={locale} messages={messages[locale]} timeZone={Intl.DateTimeFormat().resolvedOptions().timeZone}>
       <LocaleContext.Provider value={{ locale, changeLocale }}>
         <AuthProvider>
           <ThemeProvider>
