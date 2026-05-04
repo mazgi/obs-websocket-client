@@ -29,7 +29,7 @@
     "dotenv": "^17.4.2",
     "express-session": "^1.19.0",
     "jsonwebtoken": "^9.0.3",
-    "nestjs-i18n": "^10.8.4",
+    "nestjs-i18n": "^10.8.3",
     "nodemailer": "^8.0.7",
     "otpauth": "^9.5.1",
     "passport": "^0.7.0",
